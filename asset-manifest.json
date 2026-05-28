@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/karthick-Unofficial/habitflow/static/css/main.6752f427.css",
+    "main.js": "/karthick-Unofficial/habitflow/static/js/main.0c31b61c.js",
+    "static/js/453.ff639b32.chunk.js": "/karthick-Unofficial/habitflow/static/js/453.ff639b32.chunk.js",
+    "index.html": "/karthick-Unofficial/habitflow/index.html",
+    "main.6752f427.css.map": "/karthick-Unofficial/habitflow/static/css/main.6752f427.css.map",
+    "main.0c31b61c.js.map": "/karthick-Unofficial/habitflow/static/js/main.0c31b61c.js.map",
+    "453.ff639b32.chunk.js.map": "/karthick-Unofficial/habitflow/static/js/453.ff639b32.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6752f427.css",
+    "static/js/main.0c31b61c.js"
+  ]
+}
